@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lingu — Books, Systems &amp; Coaching</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">◆</span>
+        <span>Lin<span class="accent">gu</span></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#faq">FAQ</a>
+        <a href="#products" class="btn btn-sm btn-primary">Browse Catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="pill">Instant Digital Delivery · Powered by Stripe</div>
+        <h1>Books, Systems &amp; Programs Built to Help You Ship Faster</h1>
+        <p class="hero-sub">
+          From \$5 quick-start guides to \$3,798 1-on-1 accelerators. Pick the tier that fits where you are right now and get instant access.
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Explore All 7 Tiers</a>
+          <a href="#faq" class="btn btn-ghost">How Delivery Works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Digital Product Catalog</h2>
+            <p class="muted">Select a category or browse every tier from \$5 to \$3,798.</p>
+          </div>
+          <div class="filters" role="tablist" aria-label="Product categories">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="books" role="tab" aria-selected="false">Books &amp; Guides</button>
+            <button class="filter-btn" data-filter="systems" role="tab" aria-selected="false">Templates &amp; Kits</button>
+            <button class="filter-btn" data-filter="coaching" role="tab" aria-selected="false">Courses &amp; Coaching</button>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="container faq-inner">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>How do I receive my digital product?</h3>
+            <p>Immediately after completing checkout on Stripe, you are redirected to your download/access page and receive a receipt email with your link.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is payment secure?</h3>
+            <p>Yes. All payments are processed directly by Stripe with 256-bit SSL encryption. We never see or store your card details.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Can I upgrade to a higher tier later?</h3>
+            <p>Yes. Start with a \$5 or \$10 book, and if you want the full system or coaching later, reach out with your receipt for an upgrade credit.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What format are the books and templates?</h3>
+            <p>Books are delivered as high-resolution PDFs (readable on any device). Templates include Notion duplicate links and/or spreadsheet files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Lingu. All rights reserved.</span>
+      <span class="muted">Secure checkout powered by Stripe</span>
+    </div>
+  </footer>
+
+  <!-- Checkout Preview Modal (shown when Stripe Payment Link is not yet configured) -->
+  <div id="checkout-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="pill">Coming Soon</div>
+      <h3 id="modal-title">Product Title</h3>
+      <p id="modal-price" class="modal-price"></p>
+      <p class="modal-desc">
+        Checkout is currently under construction. Check back soon—secure Stripe payments will be live shortly!
+      </p>
+      <div class="modal-actions">
+        <button id="modal-dismiss" class="btn btn-primary">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
