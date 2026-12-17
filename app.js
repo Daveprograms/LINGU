@@ -1,6 +1,7 @@
 // Paste your live Stripe Payment Links here for each product ID.
 // Example: p5: "https://buy.stripe.com/test_abc123"
 const STRIPE_LINKS = {
+  p2: "",
   p5: "",
   p10: "",
   p100: "",
@@ -11,6 +12,21 @@ const STRIPE_LINKS = {
 };
 
 const PRODUCTS = [
+  {
+    id: "p2",
+    price: 2,
+    category: "books",
+    badge: "Starter",
+    format: "Cheat Sheet (PDF)",
+    title: "The \$2 Millionaire Cheat Sheet",
+    description:
+      "A 1-page high-impact cheat sheet with the daily wealth habits, trading rules, and money formulas you can print or save on your phone.",
+    includes: [
+      "1-page printable PDF cheat sheet",
+      "Daily wealth & trading checklist",
+      "Instant digital download",
+    ],
+  },
   {
     id: "p5",
     price: 5,
